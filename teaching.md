@@ -9,11 +9,13 @@ redirect_from:
 
 ### Lecturer for Courses at CUHK
 
-Money and Banking, 2026
+ECON3410 Money and Banking, 2026-2027
 
-Development Economics, 2026
+ECON3460 Development Economics, 2026
 
-Guided Study in Current Economic Problems II, 2026
+ECON2901 Guided Study in Current Economic Problems I, 2027
+
+ECON4901 Guided Study in Current Economic Problems II, 2026
 
 <br>
 
