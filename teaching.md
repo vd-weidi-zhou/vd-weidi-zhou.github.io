@@ -13,6 +13,8 @@ ECON3410 Money and Banking, 2026-2027
 
 ECON3460 Development Economics, 2026
 
+ECON3350 China and World Economy, 2027
+
 ECON2901 Guided Study in Current Economic Problems I, 2027
 
 ECON4901 Guided Study in Current Economic Problems II, 2026
